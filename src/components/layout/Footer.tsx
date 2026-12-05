@@ -1,6 +1,6 @@
 import { ArrowUp } from "lucide-react";
 import { Brand } from "../ui/Design";
-import { nav, temple, periods } from "../../data/temple";
+import { developerContact, nav, temple, periods } from "../../data/temple";
 export function Footer() {
   return (
     <footer>
@@ -49,7 +49,10 @@ export function Footer() {
         </div>
         <div className="foot-bottom">
           <span>
-            © {new Date().getFullYear()} {temple.name}
+            © {new Date().getFullYear()} {temple.name} · Developer contact:{" "}
+            <a className="developer-link" href={developerContact.url}>
+              {developerContact.name}
+            </a>
           </span>
           <a href="#home">
             Back to top <ArrowUp size={14} />

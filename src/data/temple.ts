@@ -1,4 +1,8 @@
 import type { Festival, Period, Story } from "../types/content";
+export const developerContact = {
+  name: "Geethesh",
+  url: "https://geethesh-kulal.web.app/",
+};
 export const temple = {
   name: "Sri Divya Kshetra Temple",
   shortName: "Sri Divya Kshetra",

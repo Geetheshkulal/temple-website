@@ -1,4 +1,13 @@
 import { test, expect } from "@playwright/test";
+test("footer developer contact opens the portfolio in the same tab", async ({ page }) => {
+  const portfolio = "https://geethesh-kulal.web.app/";
+  await page.route(portfolio, (route) => route.fulfill({ contentType: "text/html", body: "Portfolio" }));
+  await page.goto("/");
+  const link = page.getByRole("contentinfo").getByRole("link", { name: "Geethesh", exact: true });
+  await expect(link).toHaveAttribute("href", portfolio);
+  await link.click();
+  await expect(page).toHaveURL(portfolio);
+});
 for (const width of [320, 390, 768, 1440, 1920])
   test(`layout, anchors and local images at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 850 });
