@@ -1,5 +1,8 @@
 test-results/
 playwright-report/
+# Local Firebase CLI cache and diagnostic logs
+.firebase/
+firebase-debug.log*
 # Logs
 logs
 *.log
